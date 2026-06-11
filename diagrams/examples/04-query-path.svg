@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520">
+  <rect width="1200" height="520" fill="none"/>
+  <style>
+    .box{fill:#111827;stroke:#60a5fa;stroke-width:3;rx:14}
+    .text{fill:#f8fafc;font:700 28px Arial, sans-serif;text-anchor:middle}
+    .sub{fill:#cbd5e1;font:400 20px Arial, sans-serif;text-anchor:middle}
+    .arrow{stroke:#94a3b8;stroke-width:4;fill:none;marker-end:url(#m)}
+  </style>
+  <defs>
+    <marker id="m" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+  <rect class="box" x="40" y="180" width="180" height="110" rx="14"/>
+  <text class="text" x="130" y="225">Pregunta</text>
+  <text class="sub" x="130" y="258">del negocio</text>
+
+  <rect class="box" x="280" y="180" width="180" height="110" rx="14"/>
+  <text class="text" x="370" y="225">Consulta</text>
+  <text class="sub" x="370" y="258">SQL</text>
+
+  <rect class="box" x="520" y="180" width="180" height="110" rx="14"/>
+  <text class="text" x="610" y="225">Optimizador</text>
+  <text class="sub" x="610" y="258">elige el camino</text>
+
+  <rect class="box" x="760" y="180" width="180" height="110" rx="14"/>
+  <text class="text" x="850" y="225">Plan de</text>
+  <text class="sub" x="850" y="258">ejecución</text>
+
+  <rect class="box" x="1000" y="180" width="160" height="110" rx="14"/>
+  <text class="text" x="1080" y="220">Resultado</text>
+  <text class="sub" x="1080" y="252">+ costo</text>
+
+  <path class="arrow" d="M220 235 L280 235"/>
+  <path class="arrow" d="M460 235 L520 235"/>
+  <path class="arrow" d="M700 235 L760 235"/>
+  <path class="arrow" d="M940 235 L1000 235"/>
+
+  <rect x="430" y="340" width="360" height="100" rx="14" fill="#0f172a" stroke="#f59e0b" stroke-width="2"/>
+  <text class="sub" x="610" y="382">PostgreSQL decide según estadísticas,</text>
+  <text class="sub" x="610" y="412">estimaciones y costo esperado.</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+  <rect width="1200" height="560" fill="none"/>
+  <style>
+    .panel{fill:#111827;stroke:#60a5fa;stroke-width:3;rx:16}
+    .title{fill:#f8fafc;font:700 30px Arial, sans-serif;text-anchor:middle}
+    .body{fill:#cbd5e1;font:400 20px Arial, sans-serif;text-anchor:middle}
+    .cell{fill:#1f2937;stroke:#334155;stroke-width:1}
+    .hit{fill:#f59e0b}
+    .idx{fill:#10b981}
+  </style>
+
+  <rect class="panel" x="40" y="70" width="500" height="390" rx="16"/>
+  <text class="title" x="290" y="120">Seq Scan</text>
+  <text class="body" x="290" y="155">Lee gran parte o toda la tabla</text>
+  <g transform="translate(110,190)">
+    <rect class="cell" x="0" y="0" width="300" height="36"/>
+    <rect class="cell" x="0" y="38" width="300" height="36"/>
+    <rect class="cell" x="0" y="76" width="300" height="36"/>
+    <rect class="cell" x="0" y="114" width="300" height="36"/>
+    <rect class="cell" x="0" y="152" width="300" height="36"/>
+    <rect class="cell" x="0" y="190" width="300" height="36"/>
+    <rect class="cell" x="0" y="228" width="300" height="36"/>
+    <rect class="cell hit" x="0" y="266" width="300" height="36"/>
+  </g>
+  <text class="body" x="290" y="500">Puede ser razonable en tablas pequeñas</text>
+
+  <rect class="panel" x="660" y="70" width="500" height="390" rx="16"/>
+  <text class="title" x="910" y="120">Index Scan</text>
+  <text class="body" x="910" y="155">Usa un índice para llegar al subconjunto</text>
+  <g transform="translate(710,210)">
+    <rect class="idx" x="0" y="0" width="120" height="28" rx="8"/>
+    <rect class="idx" x="0" y="40" width="120" height="28" rx="8"/>
+    <rect class="idx" x="0" y="80" width="120" height="28" rx="8"/>
+    <rect class="idx" x="0" y="120" width="120" height="28" rx="8"/>
+    <rect class="cell hit" x="220" y="120" width="180" height="40"/>
+  </g>
+  <text class="body" x="910" y="500">Conviene cuando el filtro reduce bien el conjunto</text>
+</svg>
